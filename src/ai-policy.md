@@ -1,7 +1,11 @@
 ---
+lastUpdated: 2026-12-28
 layout: layout/page.njk
 title: '"AI" Usage Policy'
 ---
+
+<small><strong>Last Updated:</strong> {{lastUpdated | postDate}}</small>
+
 Let it be known that I, Katerina Temperance Janzen, to the best of my knowledge and ability, do hereby attest that every word of every sentence of every paragraph comprising the written word content of this website is solely the expression of my own thoughts in my own words by my own hand. Every typo, comma-splice, or split infinitive was composed by me — a living, breathing, flesh-and-blood *human* writer — except where **explicitly** stated otherwise.
 
 Every line of code which implements the structure, appearance, and functionality of this website, every bug, every broken link, every visual artifact, is solely the work of me — an analytically-minded *human* software developer — except in the case of software dependencies[^1] or where **explicitly** stated otherwise.
